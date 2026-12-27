@@ -45,6 +45,7 @@
 | **Coding Plan 对比** | 实时更新的聚合型网站，横向评测并对比各家 LLM 服务商的 Coding Plan，挑选生产力 API 的绝佳参考。 | [🔗 访问网站](https://www.coding-plan.xyz/) |
 | **Antigravity Manager** | 一款轻量级、高效的管理工具，旨在帮助开发者更便捷地管理和调度 API 资源与环境配置。 | [🔗 GitHub 仓库](https://github.com/lbjlaq/Antigravity-Manager) |
 | **Sub2API** | 能够将节点订阅链接转换为可用 API 格式的实用工具，极大方便了复杂网络环境下的自动化调度。 | [🔗 GitHub 仓库](https://github.com/Wei-Shaw/sub2api) |
+| **Bitpont MCP** | 让 AI 助手查询跨链支持的网络和代币、比较兑换报价。部分公开数据可免密钥查询，有额度限制。受邀钱包接受邀请后，邀请人可获 Bitpont 实收的合资格手续费的 20%。 | [🔗 接入指南](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) · [邀请规则](https://www.bitpont.com/referrals/) |
 
 ---
 
