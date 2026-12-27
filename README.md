@@ -31,6 +31,7 @@
 | **OpenCode Go** | 专为开发者优化的代码模型 API 中转服务，提供低延迟的代码补全与生成接口。 | 高效便捷的代码模型接入方案 | [🔗 访问网站](https://opencode.ai/zh/go) |
 | **OpenRouter** | 国际知名的通用 API 聚合器，涵盖几乎所有开源与闭源模型，支持按需扣费。 | 🆓 提供免费模型节点（Free tier）供测试 | [🔗 访问官网](https://openrouter.ai/) |
 | **AtomGit** | 提供GLM、DeepSeek等模型| 🆓 免费 Coding Plan，适合开发者低成本起步 | [🔗 访问官网](https://ai.atomgit.com/serverless-api) |
+| **北洛API** | 面向开发者的多模型 API 网关，支持 GPT、Claude、Gemini、Grok 和 DeepSeek。 | 注册用户可[每日签到](https://beiluoxi.xyz/daily-checkin)领取站内额度，常规调用[按量计费](https://beiluoxi.xyz/api/provider/pricing)。 | [访问官网](https://beiluoxi.xyz/) |
 ---
 
 ## 🛠️ 实用工具与生产力客户端 (Developer Tools & Clients)
